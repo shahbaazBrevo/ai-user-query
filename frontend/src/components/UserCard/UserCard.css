@@ -1,0 +1,193 @@
+.user-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.user-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 20px 0;
+}
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+.user-identity {
+  min-width: 0;
+}
+
+.user-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-occupation {
+  font-size: 0.82rem;
+  color: #64748b;
+  margin: 2px 0 0;
+}
+
+.user-card-body {
+  padding: 16px 20px;
+}
+
+.user-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.bmi-badge {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+}
+
+.bmi-underweight {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.bmi-normal {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.bmi-overweight {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.bmi-obese {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.detail-icon {
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.user-hobbies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hobby-tag {
+  padding: 4px 10px;
+  font-size: 0.73rem;
+  background: #eef2ff;
+  color: #4338ca;
+  border-radius: 14px;
+  font-weight: 500;
+}
+
+.hobby-more {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.user-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px 20px;
+  border-top: 1px solid #f1f5f9;
+  background: #fafbfc;
+}
+
+.footer-tag {
+  padding: 4px 10px;
+  font-size: 0.73rem;
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 6px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+@media (max-width: 480px) {
+  .user-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .user-card-header {
+    padding: 16px 16px 0;
+  }
+
+  .user-card-body {
+    padding: 12px 16px;
+  }
+
+  .user-card-footer {
+    padding: 10px 16px;
+  }
+}

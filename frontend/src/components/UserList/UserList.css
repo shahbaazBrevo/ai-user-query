@@ -1,0 +1,37 @@
+.user-list {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.result-header {
+  margin-bottom: 20px;
+}
+
+.result-summary {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.result-summary strong {
+  color: #1e293b;
+}
+
+.result-query {
+  color: #6366f1;
+  font-style: italic;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .user-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
